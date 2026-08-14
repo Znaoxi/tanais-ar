@@ -1,1 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Танаис — AR</title>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+html,body{margin:0;height:100%;background:#111;color:#fff;font-family:system-ui,sans-serif}
+model-viewer{width:100%;height:100%;background:linear-gradient(#dfe8ee,#aeb7bd)}
+.card{position:fixed;left:16px;right:16px;bottom:16px;padding:14px 16px;border-radius:18px;background:#111d;backdrop-filter:blur(8px)}
+h1{font-size:22px;margin:0 0 5px}p{margin:0;font-size:14px;line-height:1.35}
+</style>
+</head>
+<body>
+<model-viewer src="tanais.glb"
+ alt="Процедурная 3D-реконструкция Танаиса"
+ camera-controls auto-rotate shadow-intensity="1"
+ ar ar-modes="webxr scene-viewer quick-look"
+ ar-placement="floor" scale="0.35 0.35 0.35">
+</model-viewer>
+<div class="card">
+<h1>Танаис · AR</h1>
+<p>Нажмите AR и наведите камеру на ровную поверхность. Фотографии не используются.</p>
+</div>
+</body>
+</html>
+ТАНАИС — бесплатная WebAR-сцена
 
+Внутри:
+- index.html — AR-страница
+- tanais.glb — процедурная 3D-сцена без фотографий
+
+Публикация через GitHub Pages:
+1. Создайте публичный репозиторий, например tanais-ar.
+2. Загрузите index.html и tanais.glb в корень репозитория.
+3. Settings → Pages → Deploy from a branch → main → /root.
+4. GitHub выдаст публичную ссылку.
+5. Эту ссылку можно превратить в QR-код.
+
+Требуется HTTPS для работы камеры/AR.
